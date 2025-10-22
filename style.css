@@ -1,0 +1,64 @@
+/* Basic Page Setup */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f3e8ff; /* light lavender background */
+  color: #2d0237; /* dark purple text */
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* Header Style */
+header {
+  background-color: #6a0dad; /* rich purple */
+  color: white;
+  padding: 20px;
+}
+
+/* Headings and Links */
+h1 {
+  color: white;
+  font-weight: bold;
+}
+
+h2 {
+  color: #5b0eeb;
+}
+
+
+a {
+  color: #8a2be2; /* vibrant violet */
+  text-decoration: none;
+  font-weight: bold;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: #a855f7; /* lighter violet hover effect */
+}
+
+/* Button */
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #7b2cbf; /* bright purple */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #9d4edd; /* lighter purple hover */
+}
+
+/* Footer */
+footer {
+  background-color: #4b0082; /* deep indigo */
+  color: white;
+  padding: 10px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
